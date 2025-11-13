@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Numeric Password Gate — Drive Viewer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+<h1>Nhập mật khẩu số</h1>
+<p>Nhập mã gồm số để mở file Drive.</p>
+<div class="display" id="display">●●●●</div>
+<div class="keypad" id="keypad">
+<button class="key">1</button>
+<button class="key">2</button>
+<button class="key">3</button>
+<button class="key">4</button>
+<button class="key">5</button>
+<button class="key">6</button>
+<button class="key">7</button>
+<button class="key">8</button>
+<button class="key">9</button>
+<button class="key">←</button>
+<button class="key">0</button>
+<button class="key">OK</button>
+</div>
+<div class="controls">
+<button id="clear">Xóa</button>
+<button id="showPlain">Hiện chữ</button>
+<button id="showHint">Gợi ý</button>
+</div>
+<div id="hintImageWrap" style="display:none;">
+<img id="hintImage" src="Dark Blue Night Sky Illustrative Quiz Time Game Instagram Post.jpg" alt="Gợi ý mật khẩu" />
+</div>
+<div class="hint small">Lưu ý: file Drive cần để chế độ “Ai có liên kết đều có thể xem”.</div>
+<div id="resultArea"></div>
+<div id="viewerWrap" class="viewer" style="display:none;">
+<iframe id="driveFrame" src="about:blank" allow="autoplay; encrypted-media" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
